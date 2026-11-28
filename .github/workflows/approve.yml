@@ -1,0 +1,38 @@
+name: Approve posts
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Post ids to approve, comma separated, or 'all'"
+        default: all
+      reject:
+        description: "Post ids to reject (optional)"
+        default: ""
+permissions:
+  contents: write
+concurrency: command-center
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Approve and upload to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+          REJECT: ${{ inputs.reject }}
+        run: python -m cc approve --ids "$IDS" --reject "$REJECT"
+      - name: Save data
+        run: |
+          git config user.name "command-center-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Approvals $(date -u +%F)"
+          git push

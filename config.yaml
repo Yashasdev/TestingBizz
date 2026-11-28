@@ -1,0 +1,47 @@
+# Command center settings. Edit on GitHub; the next run picks them up.
+
+kill_switch: false          # true = generate nothing, post nothing
+niche: "Amazon finds under $25"
+
+population:
+  target_size: 20           # living strategies
+  seed_size: 10             # strategies created by `seed`
+  min_posts_to_judge: 2     # a strategy needs this many measured posts before it can die
+  cull_fraction: 0.30       # bottom share killed each week
+  breed_fraction: 0.20      # top share that reproduces
+  children_per_parent: 2
+  immigrant_fraction: 0.10  # share of the population replaced by brand-new strategies
+  crossover_rate: 0.20
+
+daily:
+  variants_per_strategy: 5  # drafts written per living strategy
+  posts_per_day: 3          # real post slots the bandit hands out
+  max_llm_calls: 60         # hard budget guard per run
+
+judge:
+  shadow_mode: true         # true = score but don't filter (first 2 weeks)
+  keep_fraction: 0.2        # when not in shadow mode, share of drafts that survive
+
+fitness:
+  # Signals missing for a post are skipped. YouTube fills reach/engage automatically;
+  # hold/watch/shares/clicks/sales come from the Analytics API or from numbers you type in.
+  weights: {hold: 0.10, watch: 0.20, shares: 0.20, clicks: 0.15, sales: 0.20, engage: 0.10, reach: 0.05}
+  shrinkage_posts: 2        # pull small samples toward the account average
+  half_life_days: 14        # older results count less
+
+llm:
+  provider: gemini          # gemini (free tier) or offline (templates, no key needed)
+  model: gemini-2.5-flash
+  allow_paid_apis: false    # budget rule: refuse any provider marked paid
+
+posting:
+  require_approval: true    # nothing uploads until you approve it
+  youtube_privacy: public   # public, unlisted or private
+  disclosure: "#ad As an Amazon Associate I earn from qualifying purchases."
+  amazon_default_tag: ""    # your Associates tag, e.g. yourname-20
+  # Optional: extra Amazon tracking IDs, one per strategy, so each sale is credited to its strategy.
+  amazon_tracking_ids: []
+
+guardrails:
+  blocklist: [cure, cures, guaranteed, "get rich", miracle, "doctor recommended", "fda approved", "lose weight", "100% safe"]
+  max_posts_per_platform_per_day: 4
