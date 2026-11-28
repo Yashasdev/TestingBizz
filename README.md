@@ -26,7 +26,7 @@ weekly selection                                                              â”
 
 ## Setup (about 30 minutes, all free)
 
-1. **Products.** Fill `data/products.csv` with real Amazon products under $25 (see
+1. **Products.** `data/products.csv` holds 31 Amazon best sellers under $25 (prices and ratings as seen on 2026-11-28, Black Friday week, so re-check them monthly). Add your own the same way (see
    `data/products.example.csv`). `category` must match a category in `cc/genome.py`
    (desk setup, kitchen gadgets, car accessories, phone accessories, bathroom organization,
    travel gear, cleaning tools, bedroom upgrades). Only put facts you know in `notes`; the
