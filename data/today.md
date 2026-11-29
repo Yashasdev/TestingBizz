@@ -1,57 +1,55 @@
-# Posts for 2026-11-28
+# Posts for 2026-11-29
 
 Approve with the **Approve posts** workflow (Actions tab), or reject by id.
 Videos are in this run's `videos` artifact. Post the same file on TikTok and Instagram
 (add a trending sound there), then type their numbers into `data/metrics.csv`.
 
-## `p143574a8`  (judge 7.5: short hook, pattern interrupt)
-Strategy `s37765031`: before/after about desk setup, stop doing X hook, text slideshow, 15s, matter-of-fact tone, CTA 'link in bio', posted morning
+## `p05fed4f0`  (judge 6.0: number in hook)
+Strategy `sd6a064ed`: TikTok made me buy it, honest review about kitchen gadgets, bold claim hook, listicle countdown, 7s, hype tone, CTA 'save this for later', posted morning
 
 Slides:
-1. Stop overpaying for desk setup!
-1. My desk setup was missing one thing
-1. Found this: Aothia non-slip PU leather desk mat ($8.54)
+1. The best $25 I spent on my kitchen gadgets this year - part 1
+1. My kitchen gadgets was missing one thing
+1. save this for later
+
+Caption:
+```
+Alpha Grillers instant-read digital meat thermometer - TikTok made me buy it, honest review. save this for later. #amazonfinds #under25
+
+#ad As an Amazon Associate I earn from qualifying purchases.
+```
+Link: https://www.amazon.com/dp/B00S93EQUK
+
+## `pe27cce63`  (judge 6.0: number in hook)
+Strategy `scd20b6fd`: price shock about travel gear, number list hook, text slideshow, 7s, deadpan tone, CTA 'save this for later', posted evening
+
+Slides:
+1. 3 travel gear finds under $25 I use every day (under $25)
+1. My travel gear was missing one thing
+1. save this for later
+
+Caption:
+```
+BAGAIL packing cubes (8 set) - price shock. save this for later. #amazonfinds #under25
+
+#ad As an Amazon Associate I earn from qualifying purchases.
+```
+Link: https://www.amazon.com/dp/B08S35399Y
+
+## `p1a3fd999`  (judge 6.0: number in hook)
+Strategy `s137172bc`: problem-solution about phone accessories, bold claim hook, listicle countdown, 15s, matter-of-fact tone, CTA 'comment LINK', posted evening
+
+Slides:
+1. The best $25 I spent on my phone accessories this year!
+1. My phone accessories was missing one thing
+1. Found this: LISEN retractable USB-C car charger ($15.31)
 1. It does one job and does it well
-1. link in bio
+1. comment LINK
 
 Caption:
 ```
-Aothia non-slip PU leather desk mat - before/after. link in bio. #amazonfinds #under25
+LISEN retractable USB-C car charger - problem-solution. comment LINK. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B086BLQZ5L
-
-## `p5d05f034`  (judge 6.5: short hook)
-Strategy `s44083d37`: ranking from worst to best about bathroom organization, question hook, comparison split, 15s, deadpan tone, CTA 'link in bio', posted evening
-
-Slides:
-1. Why does nobody talk about this bathroom organization find?!
-1. My bathroom organization was missing one thing
-1. Found this: Adhesive shower caddy organizer (2 pack) ($9.49)
-1. It does one job and does it well
-1. link in bio
-
-Caption:
-```
-Adhesive shower caddy organizer (2 pack) - ranking from worst to best. link in bio. #amazonfinds #under25
-
-#ad As an Amazon Associate I earn from qualifying purchases.
-```
-Link: https://www.amazon.com/dp/B0C1G78CY2
-
-## `p7ccbb44a`  (judge 6.5: short hook)
-Strategy `s4b27529e`: gift ideas about bedroom upgrades, question hook, listicle countdown, 7s, hype tone, CTA 'link in bio', posted evening
-
-Slides:
-1. Why does nobody talk about this bedroom upgrades find?!
-1. My bedroom upgrades was missing one thing
-1. link in bio
-
-Caption:
-```
-Bedsure sherpa fleece throw blanket - gift ideas. link in bio. #amazonfinds #under25
-
-#ad As an Amazon Associate I earn from qualifying purchases.
-```
-Link: https://www.amazon.com/dp/B0158EQJSY
+Link: https://www.amazon.com/dp/B0D4215HCX
