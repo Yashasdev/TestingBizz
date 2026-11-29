@@ -1,2 +1,3 @@
 - 2026-11-28: seeded 10 strategies
 - 2026-11-28: 3 posts drafted (0 model calls, provider offline)
+- 2026-11-29: weekly selection ran
