@@ -5,3 +5,4 @@
 - 2026-12-01: 3 posts drafted (0 model calls, provider offline)
 - 2026-12-02: 3 posts drafted (0 model calls, provider offline)
 - 2026-12-03: 3 posts drafted (0 model calls, provider offline)
+- 2026-12-04: 3 posts drafted (0 model calls, provider offline)
