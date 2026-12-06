@@ -8,3 +8,4 @@
 - 2026-12-04: 3 posts drafted (0 model calls, provider offline)
 - 2026-12-05: 3 posts drafted (0 model calls, provider offline)
 - 2026-12-06: weekly selection ran
+- 2026-12-06: 3 posts drafted (0 model calls, provider offline)
