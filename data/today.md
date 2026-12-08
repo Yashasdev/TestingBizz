@@ -1,14 +1,14 @@
-# Posts for 2026-12-06
+# Posts for 2026-12-08
 
 Approve with the **Approve posts** workflow (Actions tab), or reject by id.
 Videos are in this run's `videos` artifact. Post the same file on TikTok and Instagram
 (add a trending sound there), then type their numbers into `data/metrics.csv`.
 
-## `pb585921d`  (judge 6.0: number in hook)
+## `p26124569`  (judge 7.5: short hook, number in hook)
 Strategy `se312f68e`: price shock about cleaning tools, under $X challenge hook, single product spotlight, 7s, matter-of-fact tone, CTA 'follow for part 2', posted morning
 
 Slides:
-1. Upgrading my cleaning tools with only $25 - part 1
+1. Upgrading my cleaning tools with only $25 (under $25)
 1. My cleaning tools was missing one thing
 1. follow for part 2
 
@@ -20,38 +20,40 @@ Retractable gap dust cleaner - price shock. follow for part 2. #amazonfinds #und
 ```
 Link: https://www.amazon.com/dp/B0BGL8QGQ4
 
-## `p30f99508`  (judge 6.0: number in hook)
-Strategy `s3590aa44`: before/after about car accessories, number list hook, single product spotlight, 15s, deadpan tone, CTA 'link in bio', posted evening
+## `p6e66ba77`  (judge 7.5: short hook, pattern interrupt)
+Strategy `s37765031`: before/after about desk setup, stop doing X hook, text slideshow, 15s, matter-of-fact tone, CTA 'link in bio', posted morning
 
 Slides:
-1. 3 car accessories finds under $25 I use every day - part 1
-1. My car accessories was missing one thing
-1. Found this: HOTOR leakproof car trash can ($9.48)
+1. Stop overpaying for desk setup
+1. My desk setup was missing one thing
+1. Found this: Aothia non-slip PU leather desk mat ($8.54)
 1. It does one job and does it well
 1. link in bio
 
 Caption:
 ```
-HOTOR leakproof car trash can - before/after. link in bio. #amazonfinds #under25
+Aothia non-slip PU leather desk mat - before/after. link in bio. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B07VGRVKSN
+Link: https://www.amazon.com/dp/B086BLQZ5L
 
-## `p6db4cc67`  (judge 6.0: number in hook)
-Strategy `s137172bc`: problem-solution about phone accessories, bold claim hook, listicle countdown, 15s, matter-of-fact tone, CTA 'comment LINK', posted evening
+## `p6f0b0548`  (judge 7.5: short hook, number in hook)
+Strategy `s8a2ecf95`: things I regret not buying sooner about travel gear, under $X challenge hook, listicle countdown, 30s, matter-of-fact tone, CTA 'comment LINK', posted evening
 
 Slides:
-1. The best $25 I spent on my phone accessories this year!
-1. My phone accessories was missing one thing
-1. Found this: JTEMAN phone stand with Bluetooth speaker ($19.99)
+1. Upgrading my travel gear with only $25!
+1. My travel gear was missing one thing
+1. Found this: TESSAN European travel plug adapter (2 pack) ($20.51)
 1. It does one job and does it well
+1. Cheap enough to just try it
+1. Would I buy it again? Yes
 1. comment LINK
 
 Caption:
 ```
-JTEMAN phone stand with Bluetooth speaker - problem-solution. comment LINK. #amazonfinds #under25
+TESSAN European travel plug adapter (2 pack) - things I regret not buying sooner. comment LINK. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B08GC1G4Y9
+Link: https://www.amazon.com/dp/B0B27HX6P7
