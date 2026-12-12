@@ -1,55 +1,63 @@
-# Posts for 2026-12-11
+# Posts for 2026-12-12
 
 Approve with the **Approve posts** workflow (Actions tab), or reject by id.
 Videos are in this run's `videos` artifact. Post the same file on TikTok and Instagram
 (add a trending sound there), then type their numbers into `data/metrics.csv`.
 
-## `pf764d468`  (judge 8.5: short hook, number in hook, pattern interrupt)
-Strategy `s37765031`: before/after about desk setup, stop doing X hook, text slideshow, 15s, matter-of-fact tone, CTA 'link in bio', posted morning
+## `p314b2d52`  (judge 7.5: short hook, number in hook)
+Strategy `s8a2ecf95`: things I regret not buying sooner about travel gear, under $X challenge hook, listicle countdown, 30s, matter-of-fact tone, CTA 'comment LINK', posted evening
 
 Slides:
-1. Stop overpaying for desk setup - part 1
-1. My desk setup was missing one thing
-1. Found this: Gogoonike adjustable laptop stand ($14.24)
+1. Upgrading my travel gear with only $25 (under $25)
+1. My travel gear was missing one thing
+1. Found this: BAGAIL packing cubes (8 set) ($16.13)
 1. It does one job and does it well
-1. link in bio
+1. Cheap enough to just try it
+1. Would I buy it again? Yes
+1. comment LINK
 
 Caption:
 ```
-Gogoonike adjustable laptop stand - before/after. link in bio. #amazonfinds #under25
+BAGAIL packing cubes (8 set) - things I regret not buying sooner. comment LINK. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B0C7BKZ883
+Link: https://www.amazon.com/dp/B08S35399Y
 
-## `p35264af7`  (judge 7.5: short hook, pattern interrupt)
-Strategy `s6ff523a5`: Amazon vs expensive brand dupe about kitchen gadgets, stop doing X hook, text slideshow, 7s, deadpan tone, CTA 'follow for part 2', posted morning
+## `p43711221`  (judge 6.0: number in hook)
+Strategy `sb111b074`: problem-solution about kitchen gadgets, bold claim hook, listicle countdown, 15s, matter-of-fact tone, CTA 'save this for later', posted lunch
 
 Slides:
-1. Stop overpaying for kitchen gadgets
+1. The best $25 I spent on my kitchen gadgets this year - honestly
 1. My kitchen gadgets was missing one thing
-1. follow for part 2
+1. Found this: Fullstar Pro vegetable chopper and spiralizer ($23.74)
+1. It does one job and does it well
+1. save this for later
 
 Caption:
 ```
-Kitchen Mama battery-operated electric can opener - Amazon vs expensive brand dupe. follow for part 2. #amazonfinds #under25
+Fullstar Pro vegetable chopper and spiralizer - problem-solution. save this for later. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B07FVQLBL3
+Link: https://www.amazon.com/dp/B0764HS4SL
 
-## `pcf4cb9c0`  (judge 6.5: short hook)
-Strategy `s4b27529e`: gift ideas about bedroom upgrades, question hook, listicle countdown, 7s, hype tone, CTA 'link in bio', posted evening
+## `pbb06240b`  (judge 7.5: short hook, pattern interrupt)
+Strategy `seb7b0e8e`: things I regret not buying sooner about cleaning tools, stop doing X hook, comparison split, 30s, matter-of-fact tone, CTA 'comment LINK', posted morning
 
 Slides:
-1. Why does nobody talk about this bedroom upgrades find?!
-1. My bedroom upgrades was missing one thing
-1. link in bio
+1. Stop overpaying for cleaning tools!
+1. My cleaning tools was missing one thing
+1. Found this: MR.SIGA toilet bowl brush and holder ($16.99)
+1. It does one job and does it well
+1. Cheap enough to just try it
+1. Would I buy it again? Yes
+1. comment LINK
 
 Caption:
 ```
-BEDLORE waterproof mattress protector (queen) - gift ideas. link in bio. #amazonfinds #under25
+MR.SIGA toilet bowl brush and holder - things I regret not buying sooner. comment LINK. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B0C1NM42PN
+Link: https://www.amazon.com/dp/B08TM4WH2Q
