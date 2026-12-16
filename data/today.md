@@ -1,63 +1,59 @@
-# Posts for 2026-12-15
+# Posts for 2026-12-16
 
 Approve with the **Approve posts** workflow (Actions tab), or reject by id.
 Videos are in this run's `videos` artifact. Post the same file on TikTok and Instagram
 (add a trending sound there), then type their numbers into `data/metrics.csv`.
 
-## `pb938c410`  (judge 7.5: short hook, pattern interrupt)
-Strategy `s3b2c6469`: gift ideas about cleaning tools, question hook, single product spotlight, 15s, deadpan tone, CTA 'follow for part 2', posted morning
+## `p3a8f95a7`  (judge 8.5: short hook, number in hook, pattern interrupt)
+Strategy `s6ff523a5`: Amazon vs expensive brand dupe about kitchen gadgets, stop doing X hook, text slideshow, 7s, deadpan tone, CTA 'follow for part 2', posted morning
 
 Slides:
-1. Why does nobody talk about this cleaning tools find?
-1. My cleaning tools was missing one thing
-1. Found this: Clorox ToiletWand toilet cleaning kit ($20.06)
-1. It does one job and does it well
+1. Stop overpaying for kitchen gadgets (under $25)
+1. My kitchen gadgets was missing one thing
 1. follow for part 2
 
 Caption:
 ```
-Clorox ToiletWand toilet cleaning kit - gift ideas. follow for part 2. #amazonfinds #under25
+Alpha Grillers instant-read digital meat thermometer - Amazon vs expensive brand dupe. follow for part 2. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B07ZGHZVRY
+Link: https://www.amazon.com/dp/B00S93EQUK
 
-## `p1559f2cf`  (judge 6.0: number in hook)
-Strategy `sa36a8e41`: price shock about desk setup, question hook, text slideshow, 30s, cozy tone, CTA 'link in bio', posted morning
+## `p74adf43a`  (judge 6.0: number in hook)
+Strategy `s3590aa44`: before/after about car accessories, number list hook, single product spotlight, 15s, deadpan tone, CTA 'link in bio', posted evening
 
 Slides:
-1. Why does nobody talk about this desk setup find? (under $25)
-1. My desk setup was missing one thing
-1. Found this: 25-piece clear plastic drawer organizer set ($16.13)
+1. 3 car accessories finds under $25 I use every day (under $25)
+1. My car accessories was missing one thing
+1. Found this: HOTOR leakproof car trash can ($9.48)
 1. It does one job and does it well
-1. Cheap enough to just try it
-1. Would I buy it again? Yes
 1. link in bio
 
 Caption:
 ```
-25-piece clear plastic drawer organizer set - price shock. link in bio. #amazonfinds #under25
+HOTOR leakproof car trash can - before/after. link in bio. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B0B1M6ML2J
+Link: https://www.amazon.com/dp/B07VGRVKSN
 
-## `p98e53c19`  (judge 7.5: short hook, pattern interrupt)
-Strategy `s7ec9503f`: gift ideas about kitchen gadgets, question hook, single product spotlight, 30s, matter-of-fact tone, CTA 'follow for part 2', posted morning
+## `pe7c44bec`  (judge 7.5: short hook, number in hook)
+Strategy `s8a2ecf95`: things I regret not buying sooner about travel gear, under $X challenge hook, listicle countdown, 30s, matter-of-fact tone, CTA 'comment LINK', posted evening
 
 Slides:
-1. Why does nobody talk about this kitchen gadgets find?
-1. My kitchen gadgets was missing one thing
-1. Found this: Kitchen Mama battery-operated electric can opener ($19.99)
+1. Upgrading my travel gear with only $25!
+1. My travel gear was missing one thing
+1. Found this: EACHY PU leather travel makeup bag ($20.39)
 1. It does one job and does it well
 1. Cheap enough to just try it
 1. Would I buy it again? Yes
-1. follow for part 2
+1. comment LINK
 
 Caption:
 ```
-Kitchen Mama battery-operated electric can opener - gift ideas. follow for part 2. #amazonfinds #under25
+EACHY PU leather travel makeup bag - things I regret not buying sooner. comment LINK. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B07FVQLBL3
+Link: https://www.amazon.com/dp/B0BRR6Q2ZD
