@@ -22,3 +22,11 @@ Living before: 14. Judged: 0. Killed: 0. Born: 0 children + 2 immigrants. Living
 
 **Judge check:** only 0 measured posts, need 9.
 
+## Generation report 2026-12-20
+
+Living before: 16. Judged: 0. Killed: 0. Born: 0 children + 2 immigrants. Living now: 18.
+
+**What matters:** not enough measured posts yet.
+
+**Judge check:** only 0 measured posts, need 9.
+
