@@ -1,59 +1,61 @@
-# Posts for 2026-12-21
+# Posts for 2026-12-22
 
 Approve with the **Approve posts** workflow (Actions tab), or reject by id.
 Videos are in this run's `videos` artifact. Post the same file on TikTok and Instagram
 (add a trending sound there), then type their numbers into `data/metrics.csv`.
 
-## `pcf0979dd`  (judge 7.5: short hook, number in hook)
-Strategy `se312f68e`: price shock about cleaning tools, under $X challenge hook, single product spotlight, 7s, matter-of-fact tone, CTA 'follow for part 2', posted morning
+## `p99fa359e`  (judge 7.5: short hook, pattern interrupt)
+Strategy `s37765031`: before/after about desk setup, stop doing X hook, text slideshow, 15s, matter-of-fact tone, CTA 'link in bio', posted morning
 
 Slides:
-1. Upgrading my cleaning tools with only $25 - honestly
-1. My cleaning tools was missing one thing
-1. follow for part 2
-
-Caption:
-```
-Keyboard and laptop cleaning kit - price shock. follow for part 2. #amazonfinds #under25
-
-#ad As an Amazon Associate I earn from qualifying purchases.
-```
-Link: https://www.amazon.com/dp/B0C2VBXRYG
-
-## `pfad8ae3b`  (judge 6.0: number in hook)
-Strategy `s3590aa44`: before/after about car accessories, number list hook, single product spotlight, 15s, deadpan tone, CTA 'link in bio', posted evening
-
-Slides:
-1. 3 car accessories finds under $25 I use every day - honestly
-1. My car accessories was missing one thing
-1. Found this: HOTOR leakproof car trash can ($9.48)
+1. Stop overpaying for desk setup!
+1. My desk setup was missing one thing
+1. Found this: Gogoonike adjustable laptop stand ($14.24)
 1. It does one job and does it well
 1. link in bio
 
 Caption:
 ```
-HOTOR leakproof car trash can - before/after. link in bio. #amazonfinds #under25
+Gogoonike adjustable laptop stand - before/after. link in bio. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B07VGRVKSN
+Link: https://www.amazon.com/dp/B0C7BKZ883
 
-## `pc0a4b1d8`  (judge 7.5: short hook, pattern interrupt)
-Strategy `seb7b0e8e`: things I regret not buying sooner about cleaning tools, stop doing X hook, comparison split, 30s, matter-of-fact tone, CTA 'comment LINK', posted morning
+## `pda10dee2`  (judge 7.5: short hook, pattern interrupt)
+Strategy `s7ec9503f`: gift ideas about kitchen gadgets, question hook, single product spotlight, 30s, matter-of-fact tone, CTA 'follow for part 2', posted morning
 
 Slides:
-1. Stop overpaying for cleaning tools!
-1. My cleaning tools was missing one thing
-1. Found this: Keyboard and laptop cleaning kit ($12.82)
+1. Why does nobody talk about this kitchen gadgets find?
+1. My kitchen gadgets was missing one thing
+1. Found this: Alpha Grillers instant-read digital meat thermometer ($11.69)
 1. It does one job and does it well
 1. Cheap enough to just try it
 1. Would I buy it again? Yes
-1. comment LINK
+1. follow for part 2
 
 Caption:
 ```
-Keyboard and laptop cleaning kit - things I regret not buying sooner. comment LINK. #amazonfinds #under25
+Alpha Grillers instant-read digital meat thermometer - gift ideas. follow for part 2. #amazonfinds #under25
 
 #ad As an Amazon Associate I earn from qualifying purchases.
 ```
-Link: https://www.amazon.com/dp/B0C2VBXRYG
+Link: https://www.amazon.com/dp/B00S93EQUK
+
+## `pfc446b71`  (judge 6.0: number in hook)
+Strategy `sb111b074`: problem-solution about kitchen gadgets, bold claim hook, listicle countdown, 15s, matter-of-fact tone, CTA 'save this for later', posted lunch
+
+Slides:
+1. The best $25 I spent on my kitchen gadgets this year - part 1
+1. My kitchen gadgets was missing one thing
+1. Found this: Alpha Grillers instant-read digital meat thermometer ($11.69)
+1. It does one job and does it well
+1. save this for later
+
+Caption:
+```
+Alpha Grillers instant-read digital meat thermometer - problem-solution. save this for later. #amazonfinds #under25
+
+#ad As an Amazon Associate I earn from qualifying purchases.
+```
+Link: https://www.amazon.com/dp/B00S93EQUK
